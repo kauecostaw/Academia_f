@@ -1,0 +1,835 @@
+
+.formulario {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topo button {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.formulario h1 {
+  font-size: 32px;
+  margin-top: 45px;
+}
+
+.formulario p {
+  color: #999;
+}
+
+.campos {
+  background: #191715;
+  padding: 25px;
+  border-radius: 25px;
+  margin-top: 30px;
+}
+
+.campos > label {
+  display: block;
+  color: #aaa;
+  font-size: 12px;
+  font-weight: bold;
+  margin: 18px 0 8px;
+}
+
+.campos > input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border-radius: 25px;
+  background: #080808;
+  border: 1px solid #333;
+  color: white;
+}
+
+.sexo {
+  display: flex;
+  gap: 8px;
+}
+
+.sexo button {
+  background: #080808;
+  border: 1px solid #333;
+  color: white;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.sexo .selecionado {
+  border-color: #e8c52a;
+  color: #e8c52a;
+}
+
+.planos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plano {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #080808;
+  border: 1px solid #333;
+  border-radius: 25px;
+  padding: 15px;
+  cursor: pointer;
+}
+
+.plano input {
+  accent-color: #e8c52a;
+}
+
+.plano span {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+}
+
+.plano small {
+  color: #999;
+}
+
+.plano > strong {
+  font-size: 13px;
+}
+
+.cadastrar {
+  width: 100%;
+  padding: 16px;
+  margin-top: 25px;
+  background: #e8c52a;
+  color: black;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.campos {
+  text-align: left;
+}
+
+.campos > label {
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+
+.inicio {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.inicio h2 {
+  color: #e8c52a;
+  text-align: center;
+}
+
+.conteudo {
+  max-width: 450px;
+  margin: 80px auto;
+  text-align: left;
+}
+
+.conteudo h4 {
+  color: #e8c52a;
+}
+
+.conteudo h1 {
+  font-size: 45px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.conteudo p {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.entrar, .criar {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.entrar {
+  background: #e8c52a;
+  border: none;
+}
+
+.criar {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+
+
+/* PAINEL */
+
+.painel {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.painel-topo {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.painel-topo h2 {
+  color: #e8c52a;
+}
+
+.saudacao {
+  margin: 35px 0;
+}
+
+.saudacao p {
+  color: #999;
+}
+
+.semana, .treino, .motivacao {
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.dias {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dias span {
+  background: #333;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+.dias span:nth-child(2) {
+  background: #e8c52a;
+  color: black;
+}
+
+.treino > span {
+  color: #e8c52a;
+}
+
+.treino p, .motivacao p {
+  color: #aaa;
+}
+
+.treino button {
+  width: 100%;
+  padding: 15px;
+  background: #e8c52a;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
+
+/* LISTAGEM DE ALUNOS */
+
+.alunos {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.alunos h2 {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.alunos > input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  background: #080808;
+  border: 1px solid #333;
+  border-radius: 25px;
+  color: white;
+}
+
+.filtros {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.filtros button {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  background: #222;
+  color: white;
+  cursor: pointer;
+}
+
+.filtros button.ativo {
+  background: #e8c52a;
+  color: black;
+}
+
+.aluno {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 20px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.iniciais {
+  background: #292510;
+  border: 2px solid #e8c52a;
+  color: #e8c52a;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.dados-aluno {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dados-aluno span,
+.dados-aluno small {
+  color: #999;
+  font-size: 12px;
+}
+
+.aluno > span {
+  font-size: 25px;
+  color: #aaa;
+}
+
+
+
+
+
+/* TREINOS */
+
+.treinos {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.treinos h2 {
+  color: white;
+}
+
+.ficha {
+  background: #191919;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 25px 0;
+}
+
+.ficha p {
+  color: #e8c52a;
+  font-weight: bold;
+}
+
+.ficha h1 {
+  font-size: 24px;
+}
+
+.ficha span {
+  color: #999;
+}
+
+.treinos h3 {
+  margin-top: 30px;
+}
+
+.treino-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 12px 0;
+}
+
+.treino-card h2 {
+  color: white;
+  font-size: 20px;
+}
+
+.treino-card p {
+  color: #aaa;
+  margin: 5px 0;
+}
+
+.treino-card small {
+  color: #999;
+}
+
+.treino-card > span {
+  font-size: 25px;
+  color: #e8c52a;
+}
+
+
+.treino-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.imagem-treino {
+  width: 75px;
+  height: 75px;
+  background: #333;
+  border-radius: 15px;
+}
+
+.info-treino {
+  flex: 1;
+}
+
+.info-treino h2 {
+  margin-top: 0;
+}
+
+
+
+/* DETALHES DO TREINO */
+
+.detalhe-treino {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.detalhe-treino header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.detalhe-treino header button {
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 12px;
+  font-size: 20px;
+}
+
+.instrucao {
+  color: #aaa;
+  background: #191919;
+  padding: 18px;
+  border-radius: 20px;
+  margin: 25px 0;
+}
+
+.exercicio {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 20px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.foto-exercicio {
+  width: 75px;
+  height: 75px;
+  min-width: 75px;
+  background: #292929;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e8c52a;
+}
+
+.info-exercicio {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.info-exercicio p {
+  color: #999;
+  font-size: 12px;
+  margin: 0;
+}
+
+.iniciar-treino {
+  width: 100%;
+  padding: 18px;
+  margin-top: 15px;
+  background: #e8c52a;
+  color: black;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
+.detalhe-treino {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.detalhe-treino > button:first-child {
+  background: transparent;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.exercicio {
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 20px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.exercicio h3 {
+  color: #e8c52a;
+}
+
+.exercicio p {
+  color: #aaa;
+  margin: 8px 0;
+}
+
+.iniciar-treino {
+  width: 100%;
+  padding: 16px;
+  background: #e8c52a;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.treino-concluido {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.treino-concluido h1 {
+  color: #e8c52a;
+}
+
+.treino-concluido h2 {
+  margin-top: 80px;
+}
+
+.resumo {
+  background: #191919;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 30px auto;
+  max-width: 400px;
+  text-align: left;
+}
+
+.treino-concluido button {
+  background: #e8c52a;
+  padding: 15px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+
+.meu-plano {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.meu-plano h1 {
+  color: #e8c52a;
+}
+
+.plano-atual,
+.informacoes-plano {
+  background: #191919;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.plano-atual h1 {
+  font-size: 35px;
+}
+
+.informacoes-plano h3 {
+  color: #e8c52a;
+}
+
+.informacoes-plano p {
+  color: #ccc;
+}
+
+
+
+.avaliacao {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.avaliacao h1,
+.dados-avaliacao h3 {
+  color: #e8c52a;
+}
+
+.dados-avaliacao {
+  background: #191919;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.dados-avaliacao p {
+  color: #ccc;
+}
+
+
+.historico {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.historico h1 {
+  color: #e8c52a;
+}
+
+.historico-card {
+  background: #191919;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.historico-card h3 {
+  color: #e8c52a;
+}
+
+.historico-card p {
+  color: #ccc;
+}
+
+
+.perfil {
+  background: #111;
+  color: white;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.perfil h1 {
+  color: #e8c52a;
+}
+
+.foto-perfil {
+  background: #e8c52a;
+  color: #111;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px auto;
+}
+
+.dados-perfil {
+  background: #191919;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.dados-perfil h3 {
+  color: #e8c52a;
+}
+
+
+
+.opcoes-painel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.opcoes-painel button {
+  background: #191919;
+  color: white;
+  border: 1px solid #e8c52a;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+
+.voltar {
+  background: transparent;
+  color: white;
+  border: 1px solid #e8c52a;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+
+.editar-perfil {
+  background: #191919;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.editar-perfil h2 {
+  color: #e8c52a;
+  margin-bottom: 20px;
+}
+
+.editar-perfil label {
+  display: block;
+  color: white;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.editar-perfil input {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.editar-perfil input:focus {
+  outline: none;
+  border-color: #e8c52a;
+}
+
+.editar-perfil button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background: #e8c52a;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+.dados-perfil label {
+  display: block;
+  color: #e8c52a;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.dados-perfil input {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.dados-perfil input:focus {
+  outline: none;
+  border-color: #e8c52a;
+}
+
+.dados-perfil button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: #191919;
+  color: white;
+  border: 1px solid #e8c52a;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+
+.dados-perfil label {
+  text-align: left;
+  display: block;
+  width: 100%;
+}
